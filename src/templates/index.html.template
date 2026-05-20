@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Event Schedule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>1-Day Tech Event</h1>
+        <p>A full day of insightful technical talks.</p>
+    </header>
+
+    <main>
+        <section class="schedule-filter">
+            <input type="text" id="categoryFilter" placeholder="Filter by category (e.g., Frontend, Node.js)">
+        </section>
+
+        <section id="schedule">
+            <!-- Talks will be dynamically loaded here by JavaScript -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Tech Event. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
